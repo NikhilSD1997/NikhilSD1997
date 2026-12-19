@@ -22,12 +22,16 @@
 ### 🏅 Certifications
 | Certificate | Issuer | Verify |
 |---|---|---|
+| SQL (Advanced) | HackerRank | [View](https://www.hackerrank.com/certificates/d0ca06653d1a) |
 | SQL (Intermediate) | HackerRank | [View](https://www.hackerrank.com/certificates/4c35ee0a46ec) |
 | SQL (Basic) | HackerRank | [View](https://www.hackerrank.com/certificates/5f609e8d1b9e) |
 | Java (Basic) | HackerRank | [View](https://www.hackerrank.com/certificates/2c51225754c4) |
 
+### 📌 Featured project
+- 📊 **[Pathology Lab Analytics](https://github.com/NikhilSD1997/pathology-lab-analytics)**: SQL Server + Python analysis of lab operations (TAT, test mix, referrals, dengue season)
+
 ### 🚀 Upcoming projects
-- 📊 **Pathology Lab Analytics Dashboard**: SQL + Power BI on synthetic lab data (test volume, turnaround time, revenue)
+- 📊 **Pathology Lab Power BI Dashboard**: interactive version of the lab analytics project
 - 🏥 **Clinic OPD Management System**: ASP.NET Core + SQL Server
 - 🔌 **Lab Analyzer Message Parser**: open-source ASTM/HL7 parser in C#
 
